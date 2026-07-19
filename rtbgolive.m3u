@@ -1,0 +1,6 @@
+#EXTM3U
+
+#EXTINF:-1,RTB Live
+#EXTVLCOPT:http-referrer=https://www.rtbgo.bn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://d2ychbs6cqpbif.cloudfront.net/smil:rtbgo/chunklist_b4128000_slENG.m3u8?id=1229
